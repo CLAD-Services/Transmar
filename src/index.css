@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+  }
+  body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: #F8FAFC;
+    color: #0B0F19;
+    overflow-x: hidden;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Syne', sans-serif;
+    font-weight: 700;
+  }
+  ::selection {
+    background-color: #FACC15;
+    color: #0B0F19;
+  }
+}
+
+@layer components {
+  .bg-grid-industrial {
+    background-image:
+      linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+    background-size: 50px 50px;
+  }
+  .brutalist-card {
+    box-shadow: 6px 6px 0 0 #FACC15, 0 0 0 2px #1E293B;
+    transition: all 0.3s cubic-bezier(0.25, 1, 0.5, 1);
+  }
+  .brutalist-card:hover {
+    transform: translate(-4px, -4px);
+    box-shadow: 10px 10px 0 0 #FACC15, 0 0 0 2px #1E293B;
+  }
+  .btn-industrial {
+    background-color: #FACC15;
+    color: #0B0F19;
+    font-family: 'Plus Jakarta Sans', sans-serif; /* Cambiado para evitar efecto estirado */
+    font-weight: 700;
+    padding: 0.875rem 1.75rem;
+    border: 2px solid #0B0F19;
+    box-shadow: 4px 4px 0 0 #0B0F19;
+    transition: all 0.2s ease-in-out;
+    text-transform: uppercase;
+    letter-spacing: 0.05em; /* Tracking moderado */
+    cursor: pointer;
+    font-size: 0.875rem; /* Tamaño optimizado */
+  }
+  .btn-industrial:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: 6px 6px 0 0 #0B0F19;
+  }
+  .btn-industrial:active {
+    transform: translate(2px, 2px);
+    box-shadow: 0px 0px 0 0 #0B0F19;
+  }
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 6px;
+  }
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: #0B0F19;
+  }
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background: #FACC15;
+    border-radius: 4px;
+  }
+}
